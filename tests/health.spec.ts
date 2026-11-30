@@ -1,4 +1,4 @@
-import {test, expect} from '@playwright/test';
+import {test, expect} from '../src/fixtures';
 
 test('API test set up', async ({request}) => {
     const res = await request.get('/ping');
