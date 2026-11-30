@@ -4,7 +4,7 @@ import { bookingSchema, createBookingResponseSchema } from '../src/schemas/booki
 
 test.describe('Booking CRUD', () => {
 
-    test('creates a booking', async ({ bookingApi }) => {
+    test('creates a booking', { tag: '@smoke' }, async ({ bookingApi }) => {
         const data = buildBooking();
 
         const res = await bookingApi.create(data);
@@ -18,7 +18,7 @@ test.describe('Booking CRUD', () => {
 
     test('gets booking by the id', async ({ bookingApi, createdBooking }) => {
         const res = await bookingApi.get(createdBooking.id);
-        
+
         expect(res.status()).toBe(200);
         const body = bookingSchema.parse(await res.json());
         expect(body).toEqual(createdBooking.data);

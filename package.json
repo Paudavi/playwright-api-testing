@@ -5,5 +5,13 @@
     "dotenv": "^18.0.10",
     "typescript": "^7.0.2",
     "zod": "^4.6.7"
+  },
+
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
   }
+
 }
