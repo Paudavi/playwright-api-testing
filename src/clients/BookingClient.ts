@@ -24,7 +24,7 @@ export class BookingClient {
     }
 
     update(id: number, booking: Booking) {
-        return this.request.put(`booking/${id}`,
+        return this.request.put(`/booking/${id}`,
             { data: booking, headers: this.authHeaders() });
     }
 

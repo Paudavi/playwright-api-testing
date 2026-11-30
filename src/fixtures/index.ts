@@ -5,7 +5,7 @@ import { Booking, buildBooking } from '../data/bookingFactory';
 import { env } from '../config/env';
 
 type TestFixtures = {
-    bookingAPI: BookingClient;
+    bookingApi: BookingClient;
     anonymousBookingApi: BookingClient;
     createdBooking: { id: number; data: Booking };
 }
