@@ -2,3 +2,12 @@ node_modules/
 .env
 test-results/
 playwright-report/
+
+# Playwright MCP / Test Agents (local practice)
+.playwright-mcp/
+.claude/
+.mcp.json
+specs/
+tests/seed.spec.ts
+tests/saucedemo.spec.ts
+tests/checkout
